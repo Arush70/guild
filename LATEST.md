@@ -1,4 +1,4 @@
-Model: `qwen2.5-coder:3b` · run 11 · 2026-11-29 11:08 UTC
+Model: `qwen2.5-coder:3b` · run 12 · 2026-11-30 11:33 UTC
 
 # codeguild bench: 0/1 runs passed
 
@@ -6,13 +6,14 @@ Profile `ci`: frontier = ollama/qwen2.5-coder:3b, coder = ollama/qwen2.5-coder:3
 
 | run | result | tasks accepted | tests after merge | hidden checks | time | calls | tokens in/out | cost |
 |---|---|---|---|---|---|---|---|---|
-| 1 | FAIL | 1/3 | pass | 2/5 | 49.2 min | 47 | 125,152/12,222 | $0.0000 |
+| 1 | FAIL | 0/3 | pass | 1/5 | 2.3 min | 6 | 8,981/1,023 | $0.0000 |
 
 ## What went wrong
 
-- run 1, T2 Add multiply function (3 rounds): tests: test_app.py; EXISTING TESTS REMOVED (you must keep all pre-existing code and tests): bench/run-1/test_app.py::test_add, bench/run-1/test_app.py::test_subtract
+- run 1, T1 Add multiply function (1 rounds): Engineer produced no file changes after two attempts (model wrote code as text)
+- run 1, T2 Add subtract function (0 rounds): not reached
 - run 1, T3 Add divide function (0 rounds): not reached
 
 Traces (send these with the report):
 
-- run 1: `/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261129-101920-bab847/trace.jsonl`
+- run 1: `/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261130-113108-0a4821/trace.jsonl`
