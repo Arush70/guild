@@ -6,3 +6,4 @@
 - 2026-11-29 run 11, qwen2.5-coder:3b: codeguild bench: 0/1 runs passed ([report](runs/2026-11-29-run11/report.md))
 - 2026-11-30 run 12, qwen2.5-coder:3b: codeguild bench: 0/1 runs passed ([report](runs/2026-11-30-run12/report.md))
 - 2026-12-01 run 13, qwen2.5-coder:3b: codeguild bench: 0/1 runs passed ([report](runs/2026-12-01-run13/report.md))
+- 2026-12-03 run 14, qwen2.5-coder:3b: codeguild bench: 0/1 runs passed ([report](runs/2026-12-03-run14/report.md))
