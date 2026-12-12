@@ -1,0 +1,51 @@
+[
+  {
+    "index": 1,
+    "folder": "/home/runner/work/guild/guild/bench/run-1",
+    "passed": false,
+    "tasks": [
+      {
+        "id": "T1",
+        "title": "Add subtract function",
+        "accepted": true,
+        "merged": true,
+        "rounds": 1,
+        "usd": 0.0,
+        "why_not": ""
+      },
+      {
+        "id": "T2",
+        "title": "Add multiply function",
+        "accepted": false,
+        "merged": false,
+        "rounds": 1,
+        "usd": 0.0,
+        "why_not": "No existing file 'app.py' found. Please create it first."
+      },
+      {
+        "id": "T3",
+        "title": "Add divide function",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      }
+    ],
+    "tests_pass_after_merge": true,
+    "acceptance": {
+      "add": true,
+      "subtract": true,
+      "multiply": false,
+      "divide": false,
+      "divide by zero": false
+    },
+    "wall_s": 275.0,
+    "calls": 15,
+    "input_tokens": 22324,
+    "output_tokens": 1708,
+    "usd": 0.0,
+    "trace": "/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261212-165257-76124f/trace.jsonl",
+    "error": ""
+  }
+]
