@@ -1,0 +1,51 @@
+[
+  {
+    "index": 1,
+    "folder": "/home/runner/work/guild/guild/bench/run-1",
+    "passed": false,
+    "tasks": [
+      {
+        "id": "T1",
+        "title": "Add subtract function",
+        "accepted": false,
+        "merged": false,
+        "rounds": 1,
+        "usd": 0.0,
+        "why_not": "engineer produced no file changes (after push-back)"
+      },
+      {
+        "id": "T2",
+        "title": "Add multiply function",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      },
+      {
+        "id": "T3",
+        "title": "Add divide function",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      }
+    ],
+    "tests_pass_after_merge": true,
+    "acceptance": {
+      "add": true,
+      "subtract": false,
+      "multiply": false,
+      "divide": false,
+      "divide by zero": false
+    },
+    "wall_s": 2672.7,
+    "calls": 26,
+    "input_tokens": 82165,
+    "output_tokens": 4437,
+    "usd": 0.0,
+    "trace": "/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261223-084512-a98788/trace.jsonl",
+    "error": ""
+  }
+]
