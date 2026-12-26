@@ -1,0 +1,51 @@
+[
+  {
+    "index": 1,
+    "folder": "/home/runner/work/guild/guild/bench/run-1",
+    "passed": false,
+    "tasks": [
+      {
+        "id": "T1",
+        "title": "Add multiply(a: int, b: int) -> int to app.py returning a*b; add test_multiply in test_app.py covering 2*3 and 0*5.",
+        "accepted": false,
+        "merged": false,
+        "rounds": 2,
+        "usd": 0.0,
+        "why_not": "tests: test_app.py; EXISTING TESTS REMOVED (you must keep all pre-existing code and tests): bench/run-1/test_app.py::test_add"
+      },
+      {
+        "id": "T2",
+        "title": "Add subtract(a: int, b: int) -> int to app.py returning a-b; add test_subtract in test_app.py covering 5-3 and 10-0.",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      },
+      {
+        "id": "T3",
+        "title": "Add divide(a: int, b: int) -> int to app.py returning a/b; add test_divide in test_app.py covering 10/2 and 5/0.",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      }
+    ],
+    "tests_pass_after_merge": true,
+    "acceptance": {
+      "add": true,
+      "subtract": false,
+      "multiply": false,
+      "divide": false,
+      "divide by zero": false
+    },
+    "wall_s": 844.8,
+    "calls": 20,
+    "input_tokens": 49339,
+    "output_tokens": 6550,
+    "usd": 0.0,
+    "trace": "/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261226-083731-e8220c/trace.jsonl",
+    "error": ""
+  }
+]
