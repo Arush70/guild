@@ -1,0 +1,51 @@
+[
+  {
+    "index": 1,
+    "folder": "/home/runner/work/guild/guild/bench/run-1",
+    "passed": false,
+    "tasks": [
+      {
+        "id": "T1",
+        "title": "Add multiply(a, b) to app.py",
+        "accepted": true,
+        "merged": true,
+        "rounds": 1,
+        "usd": 0.0,
+        "why_not": ""
+      },
+      {
+        "id": "T2",
+        "title": "Add subtract(a, b) to app.py",
+        "accepted": false,
+        "merged": false,
+        "rounds": 3,
+        "usd": 0.0,
+        "why_not": "tests: EXISTING TESTS REMOVED (you must keep all pre-existing code and tests): bench/run-1/test_app.py::test_divide, bench/run-1/test_app.py::test_multiply"
+      },
+      {
+        "id": "T3",
+        "title": "Add divide(a, b) to app.py",
+        "accepted": false,
+        "merged": false,
+        "rounds": 0,
+        "usd": 0.0,
+        "why_not": "not reached"
+      }
+    ],
+    "tests_pass_after_merge": true,
+    "acceptance": {
+      "add": true,
+      "subtract": true,
+      "multiply": true,
+      "divide": true,
+      "divide by zero": true
+    },
+    "wall_s": 2230.9,
+    "calls": 45,
+    "input_tokens": 111873,
+    "output_tokens": 20355,
+    "usd": 0.0,
+    "trace": "/home/runner/work/guild/guild/bench/run-1/.codeguild/runs/20261231-092129-c2a5fd/trace.jsonl",
+    "error": ""
+  }
+]
